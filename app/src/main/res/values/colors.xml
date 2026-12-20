@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg_cream">#FFF9EC</color>
+    <color name="card_upper">#FF6B6B</color>
+    <color name="card_lower">#4ECDC4</color>
+    <color name="card_numbers">#FFA931</color>
+    <color name="text_dark">#2D3436</color>
+    <color name="white">#FFFFFF</color>
+    <color name="btn_check_green">#2ECC71</color>
+    <color name="btn_clear_red">#FF7675</color>
+    <color name="btn_nav_blue">#54A0FF</color>
+    <color name="canvas_border">#FFEAA7</color>
+</resources>

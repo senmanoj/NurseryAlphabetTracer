@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Little Tracer</string>
+    <string name="home_subtitle">Pick &amp; Play — Learn to Write!</string>
+    <string name="cat_upper">A - Z</string>
+    <string name="cat_upper_sub">Big Letters</string>
+    <string name="cat_lower">a - z</string>
+    <string name="cat_lower_sub">Small Letters</string>
+    <string name="cat_numbers">0 - 9</string>
+    <string name="cat_numbers_sub">Numbers</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_check">Check!</string>
+    <string name="btn_show">Show Again</string>
+    <string name="btn_speak">Hear</string>
+</resources>

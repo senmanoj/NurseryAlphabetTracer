@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.LittleTracer" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/card_upper</item>
+        <item name="colorPrimaryVariant">#E05656</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/card_lower</item>
+        <item name="android:statusBarColor">@color/bg_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
